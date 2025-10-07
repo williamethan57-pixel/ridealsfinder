@@ -1,0 +1,35 @@
+[
+    {
+        "store_name": "Walmart",
+        "city": "Warwick",
+        "zip": "02886",
+        "product_name": "Shark Striker Vacuum",
+        "old_price": 129,
+        "new_price": 59,
+        "category": "Home Goods",
+        "image": "https://via.placeholder.com/200",
+        "deal_link": "https://brickseek.com/walmart-inventory-checker"
+    },
+    {
+        "store_name": "Target",
+        "city": "Cranston",
+        "zip": "02920",
+        "product_name": "Beats Headphones",
+        "old_price": 249,
+        "new_price": 149,
+        "category": "Electronics",
+        "image": "https://via.placeholder.com/200",
+        "deal_link": "https://www.target.com"
+    },
+    {
+        "store_name": "Job Lot",
+        "city": "Providence",
+        "zip": "02903",
+        "product_name": "Kitchen Knife Set",
+        "old_price": 79,
+        "new_price": 39,
+        "category": "Home Goods",
+        "image": "https://via.placeholder.com/200",
+        "deal_link": "https://www.joblot.com"
+    }
+]
